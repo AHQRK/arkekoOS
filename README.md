@@ -6,6 +6,8 @@ Its skin system is built primarily on QML, a UI language well suited to expressi
 
 ArkekoOS is currently in development and will soon enter alpha testing.
 
+![ArkekoOS home screen](screenshots/home.png)
+
 # Roadmap
 
 - Context-based UI and settings, using Hyprland's built-in workspaces
@@ -14,6 +16,13 @@ ArkekoOS is currently in development and will soon enter alpha testing.
 - A floating window mode
 - A settings app
 - An app for customizing skins
+
+# Screenshots
+
+![Login screen](screenshots/login.png)
+![App launcher](screenshots/launcher.png)
+![Window overview](screenshots/overview.png)
+![Tiled windows](screenshots/tiling.png)
 
 # Design Priorities
 
