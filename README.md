@@ -23,6 +23,7 @@ ArkekoOS is currently in development and will soon enter alpha testing.
 ![App launcher](screenshots/launcher.png)
 ![Window overview](screenshots/overview.png)
 ![Tiled windows](screenshots/tiling.png)
+![Running apps](screenshots/preview.png)
 
 # Design Priorities
 
