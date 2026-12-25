@@ -101,6 +101,7 @@ This is the main feature of this OS. If you see absolutely anything that bothers
 
 1. Install Arch Linux by following the [Arch installation guide](https://wiki.archlinux.org/title/Installation_guide). The `archinstall` command on the Arch ISO is an easier option.
 2. New to Hyprland? Read the [Hyprland getting started guide](https://wiki.hypr.land/Getting-Started/).
+3. OpenTabletDriver is pre-installed for tablet support. Read [OpenTabletDriver](https://github.com/OpenTabletDriver/) for the source code. 
 
 You need a regular user that can use `sudo`.
 
