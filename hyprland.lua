@@ -427,8 +427,8 @@ hl.bind("CTRL + Super_L", hl.dsp.exec_cmd(basecmd .. "overview"), { release = tr
 
 -- for screenshots
 
-hl.bind("Print", hl.dsp.exec_cmd([[mkdir -p ~/Pictures && grim ~/Pictures/arkeko_$(date +%s).png && qs -p /arkeko-shell/flash/Flash.qml]]))
-hl.bind("SHIFT + Print", hl.dsp.exec_cmd([[grim -g "$(slurp)" - | wl-copy && qs -p /arkeko-shell/flash/Flash.qml]]))
+hl.bind("Print", hl.dsp.exec_cmd([[mkdir -p ~/Pictures && grim ~/Pictures/arkeko_$(date +%s).png ]]))
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd([[grim -g "$(slurp)" - | wl-copy]]))
 
 -- keep hidden windows drawing so overview previews stay live
 hl.window_rule({
