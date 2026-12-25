@@ -1,4 +1,4 @@
-//@ pragma IconTheme Cosmic
+//@ pragma IconTheme Papirus-Dark
 import QtQuick
 import Quickshell
 
