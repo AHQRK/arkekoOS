@@ -109,14 +109,12 @@ sudo pacman -S --needed git base-devel hyprland quickshell hyprpaper hyprpolkita
   noto-fonts sddm
 ```
 
-**2. Optional: tablet driver and key display (from the AUR)**
+**2. Optional: tablet driver**
 
 ```bash
 git clone https://aur.archlinux.org/opentabletdriver.git
 (cd opentabletdriver && makepkg -si)
 
-git clone https://aur.archlinux.org/showmethekey.git
-(cd showmethekey && makepkg -si)
 ```
 
 **3. Copy ArkekoOS into place**
