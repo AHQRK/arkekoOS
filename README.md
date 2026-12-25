@@ -97,7 +97,13 @@ This is the main feature of this OS. If you see absolutely anything that bothers
 
 > ArkekoOS is in early development. Try it in a virtual machine or on a spare drive first.
 
-You need a working Arch Linux install with a regular user that can use `sudo`.
+**Before you start**
+
+1. Install Arch Linux by following the [Arch installation guide](https://wiki.archlinux.org/title/Installation_guide). The `archinstall` command on the Arch ISO is an easier option.
+2. New to Hyprland? Read the [Hyprland getting started guide](https://wiki.hypr.land/Getting-Started/).
+
+You need a regular user that can use `sudo`.
+
 
 **1. Install the packages**
 
