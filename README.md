@@ -147,6 +147,12 @@ sudo reboot
 
 At the login screen, choose **Hyprland** and sign in.
 
+# Testing
+
+The ISO is built and has been tested for basic booting and installation. The ISO can not be 
+practically tested beyond this because of performance issues with my virtual machine.
+
+
 # Development & AI Usage
 
 I'm a solo developer, so this project is heavily AI-assisted, and most of the documentation will be AI-written. Without AI, it would take much longer to build. I test AI-generated code and look for bugs before pushing it. If you're opposed to AI, I plan to eventually make an AI-free version of this OS. For now, though, most of the code will be heavily AI-assisted to save time, including some time for testing and debugging.
