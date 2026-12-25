@@ -93,6 +93,55 @@ This is the main feature of this OS. If you see absolutely anything that bothers
 | Play / Pause | Play or pause media |
 | Next / Previous | Skip track |
 
+# Setup
+
+> ArkekoOS is in early development. Try it in a virtual machine or on a spare drive first.
+
+You need a working Arch Linux install with a regular user that can use `sudo`.
+
+**1. Install the packages**
+
+```bash
+sudo pacman -S --needed git base-devel hyprland quickshell hyprpaper hyprpolkitagent \
+  xdg-desktop-portal-hyprland xdg-desktop-portal-gtk qt5-wayland qt6-wayland \
+  pipewire pipewire-pulse wireplumber networkmanager upower papirus-icon-theme \
+  kitty dolphin firefox kate rofi grim slurp wl-clipboard playerctl brightnessctl \
+  noto-fonts sddm
+```
+
+**2. Optional: tablet driver and key display (from the AUR)**
+
+```bash
+git clone https://aur.archlinux.org/opentabletdriver.git
+(cd opentabletdriver && makepkg -si)
+
+git clone https://aur.archlinux.org/showmethekey.git
+(cd showmethekey && makepkg -si)
+```
+
+**3. Copy ArkekoOS into place**
+
+This replaces your Hyprland config, so the old one is backed up first.
+
+```bash
+git clone https://github.com/AHQRK/arkekoOS.git
+sudo cp -r arkekoOS/arkeko-shell /
+[ -d ~/.config/hypr ] && cp -r ~/.config/hypr ~/.config/hypr.backup
+mkdir -p ~/.config/hypr ~/Wallpapers
+cp arkekoOS/hyprland.lua arkekoOS/hyprpaper.conf ~/.config/hypr/
+```
+
+Put at least one image in `~/Wallpapers`.
+
+**4. Turn on networking and the login screen**
+
+```bash
+sudo systemctl enable NetworkManager sddm
+sudo reboot
+```
+
+At the login screen, choose **Hyprland** and sign in.
+
 # Development & AI Usage
 
 I'm a solo developer, so this project is heavily AI-assisted, and most of the documentation will be AI-written. Without AI, it would take much longer to build. I test AI-generated code and look for bugs before pushing it. If you're opposed to AI, I plan to eventually make an AI-free version of this OS. For now, though, most of the code will be heavily AI-assisted to save time, including some time for testing and debugging.
