@@ -1,0 +1,13 @@
+{
+  "accent": "#dc143c",
+  "surface": "#d914161f",
+  "surfaceDim": "#b80d0f17",
+  "card": "#14ffffff",
+  "cardHover": "#24ffffff",
+  "border": "#26ffffff",
+  "text": "#ffffff",
+  "textMuted": "#ccffffff",
+  "radius": 22,
+  "glass": "#400d0f17",
+  "glassBorder": "#26ffffff"
+}

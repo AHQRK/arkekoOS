@@ -1,0 +1,33 @@
+{
+  "skin": null,
+  "home": {
+    "enabled": null,
+    "columns": null,
+    "showClock": null,
+    "showSpotify": null,
+    "showTabletWidget": null
+  },
+  "launcher": {
+    "enabled": null,
+    "width": null,
+    "height": null,
+    "maxResults": null
+  },
+  "overview": {
+    "enabled": null,
+    "side": null,
+    "width": null,
+    "cardHeight": null
+  },
+  "dock": {
+    "enabled": null,
+    "pinnedApps": null,
+    "iconSize": null,
+    "onlyShowWhenMinimized": null
+  },
+  "qol": {
+    "autoHideOnFullscreen": null,
+    "smartUnhide": null,
+    "otdAutoStart": null
+  }
+}

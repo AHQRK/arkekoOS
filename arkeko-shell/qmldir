@@ -1,0 +1,4 @@
+singleton ShellState 1.0 ShellState.qml
+Ipc 1.0 Ipc.qml
+SkinLoader 1.0 SkinLoader.qml
+Authenticator 1.0 Authenticator.qml
