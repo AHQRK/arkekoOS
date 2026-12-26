@@ -1,10 +1,8 @@
 # ArkekoOS
 
-ArkekoOS is a looks-first, Arch-based OS built on the Hyprland compositor and Quickshell. It's designed around two core goals: visual customization and stability.
+ArkekoOS is a visuals oriented, Arch-based OS built on the Hyprland compositor and Quickshell. It's designed around two core goals: visual customization and stability. This OS aims to be the best looking OS graphically, while maintaining stabibility. Its skin system is built primarily on QML, a UI language well suited to expressive, animated interfaces.
 
-Its skin system is built primarily on QML, a UI language well suited to expressive, animated interfaces.
-
-ArkekoOS is currently in development and will soon enter alpha testing.
+ArkekoOS is currently in development and is currently in alpha testing.
 
 ![ArkekoOS home screen](screenshots/home.png)
 
